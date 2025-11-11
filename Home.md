@@ -1,5 +1,3 @@
-Welcome to the Jamf-Binary-Repair wiki!
-
 **Overview**
 
 This script automates the process of redeploying the Jamf Management Framework to macOS devices in a Jamf Pro environment. It is designed for enterprise environments where devices may require framework repair due to failed communications or outdated MDM commands.
